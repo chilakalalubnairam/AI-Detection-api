@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Voice Detection</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  
+    <div class="app-container">
+      <h1 class="main-heading">🎙️ AI vs Human Voice Detection</h1>
+  
+      <div class="card">
+        <!-- Language -->
+        <label>Select Language</label>
+        <select id="language">
+          <option>English</option>
+          <option>Tamil</option>
+          <option>Hindi</option>
+          <option>Telugu</option>
+          <option>Malayalam</option>
+        </select>
+  
+        <!-- File -->
+        <label>Upload Audio File</label>
+        <input type="file" id="audioFile" accept=".mp3" />
+  
+        <!-- Button -->
+        <button onclick="analyze()">🚀 Analyze Voice</button>
+  
+        <!-- Status / Result -->
+        <div id="status"></div>
+        <div id="result"></div>
+      </div>
+    </div>
+  
+  
+<script src="/static/script.js"></script>
+</body>
+</html>
